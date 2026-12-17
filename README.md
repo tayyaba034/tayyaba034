@@ -8,16 +8,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=360&height=44&lines=I%20code%2C%20yes%20thats%20it.;Hehe" alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
 
-I am an Agentic AI engineer
-
-🔭 &nbsp;I'm currently working on **Cybergen**  
-🌱 &nbsp;I'm currently learning **Adaptive AI**  
-👯 &nbsp;I'm looking to collaborate on **opensource developer tools**  
-😄 &nbsp;Pronouns: **she/her**
-
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
